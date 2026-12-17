@@ -2,7 +2,11 @@
 
 ![RE: STRIKE: Post Jam cover showing two pixel-art characters in a corridor](docs/images/restrike-itch-cover.png)
 
-RE: STRIKE is a side-scrolling action platformer originally made for Bullet Hell Jam 2022. Run, jump, and dash into enemies with a sword attack. The [post-jam page on itch.io](https://bigal25.itch.io/re-strike-post-jam) lists the project as canceled and offers a Windows download. This repository contains the source files from the supplied archive.
+RE: STRIKE is a side-scrolling action platformer originally made for [Bullet Hell Jam 2022](https://bigal25.itch.io/restrike). Run, jump, and dash into enemies with a sword attack. The itch.io post-jam page lists the project as canceled.
+
+[Post-jam Windows build on itch.io](https://bigal25.itch.io/re-strike-post-jam)
+
+This repository preserves the supplied post-jam source snapshot. Its exact match to the Windows build is unverified.
 
 ## Run from source
 
@@ -12,6 +16,8 @@ Run these commands with Python 3 from the repository root.
 python3 -m pip install -r requirements.txt
 python3 RESTRIKE.py
 ```
+
+## Controls
 
 | Input | Action |
 | --- | --- |
@@ -25,11 +31,13 @@ python3 RESTRIKE.py
 
 A long, straight-down attack drag can crash this archived version.
 
-## Source and levels
+## Source layout
 
 - `RESTRIKE.py` runs combat, movement, rendering, and the level editor. `spritesheet.py`, `particles.py`, and `text.py` support rendering.
-- `options.txt` holds the game settings and enables the editor in this snapshot. Press **E** to toggle the editor. In editor mode, **1**, **2**, and **3** load levels, and **8**, **9**, and **0** save over the corresponding level files.
+- `options.txt` holds the game settings. The included settings enable the level editor.
 - `levels/` contains the three saved maps. `assets/` contains the sprite maps, artwork, font, audio, and unused development assets.
+
+Press **E** to toggle the editor. In editor mode, **1**, **2**, and **3** load levels, and **8**, **9**, and **0** save over the corresponding level files.
 
 ## Credits
 

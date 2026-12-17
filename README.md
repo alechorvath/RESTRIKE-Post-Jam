@@ -4,6 +4,8 @@
 
 RE: STRIKE is a side-scrolling action platformer originally made for [Bullet Hell Jam 2022](https://bigal25.itch.io/restrike). Run, jump, and dash into enemies with a sword attack. The itch.io post-jam page lists the project as canceled.
 
+The original RE: STRIKE jam submission placed #206 overall and #123 in Visuals. Bullet Hell Jam 2022 had 294 entries; this result is based on 6 ratings. [Results](https://itch.io/jam/bullet-hell-jam-2022/rate/1501479)
+
 [Post-jam Windows build on itch.io](https://bigal25.itch.io/re-strike-post-jam)
 
 This repository preserves the supplied post-jam source snapshot. Its exact match to the Windows build is unverified.

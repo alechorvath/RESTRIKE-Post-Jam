@@ -1,0 +1,7 @@
+fullscreen: 0
+framerate: 60
+show fps: 1
+disable crosshair: 0
+disable zone: 1
+enable editor: 1
+mute music: 0
